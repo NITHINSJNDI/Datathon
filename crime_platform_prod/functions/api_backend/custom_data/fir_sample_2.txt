@@ -1,0 +1,9 @@
+FIR No: 245/2025
+Date of Report: 2025-11-02
+Location: Indiranagar, Bangalore, Coordinates: 12.9784, 77.6408
+Offense: Cyber Fraud (IT Act Sec 66D)
+Accused: Unknown (Operating under alias "TechGuru99")
+Victim: Anita Desai
+Investigation Status: Closed. The funds were traced to an offshore account and successfully frozen. Accused IP address was traced to a VPN endpoint in Eastern Europe.
+
+Notes: Victim lost ₹50,000 in a phishing scam related to a fake banking portal. Cyber cell managed to intercept the transaction before it cleared.

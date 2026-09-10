@@ -1,0 +1,17 @@
+--- CONFIDENTIAL INTEL REPORT ---
+Operation Code: Operation Phoenix
+Date: January 12, 2026
+Location Sector: Sector 7G, Industrial District
+Lead Investigator: Inspector Rajan
+
+Details:
+At 0200 hours, a coordinated breach occurred at the Central Bank branch in Sector 7G. 
+The suspects, later identified as the "Shadow Syndicate", bypassed the quantum-encrypted vault using a zero-day exploit in the security firmware. 
+Approximately $4.2 Million in untraceable bearer bonds was stolen.
+
+Suspects identified via CCTV partial match:
+1. Alias: 'Ghost' - known for cyber intrusions.
+2. Alias: 'Heavy' - explosives expert.
+
+Current Status:
+Warrants have been issued. The cyber division is tracking an IP bounce originating from a server in Eastern Europe. The investigation is ongoing and units are on high alert.

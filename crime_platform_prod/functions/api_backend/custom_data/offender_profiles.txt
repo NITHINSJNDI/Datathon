@@ -1,0 +1,31 @@
+--- CRIMINOLOGY-BASED OFFENDER PROFILES ---
+
+Offender 1:
+Name: Ramesh K.
+ID: OFF-883
+Classification: Habitual Offender
+Risk Score: 92/100
+Behavioral Traits (Modus Operandi):
+- Burglary
+- Operates late night
+- Targets isolated properties
+
+Offender 2:
+Name: Suresh P.
+ID: OFF-112
+Classification: Repeat Offender
+Risk Score: 78/100
+Behavioral Traits (Modus Operandi):
+- Vehicle Theft
+- Works in teams
+- Inter-state border smuggling
+
+Offender 3:
+Name: [REDACTED-JUVENILE]
+ID: OFF-405
+Classification: First-Time Offender
+Risk Score: 45/100
+Behavioral Traits (Modus Operandi):
+- Cyber Fraud
+- UPI Scams
+- Tech-savvy

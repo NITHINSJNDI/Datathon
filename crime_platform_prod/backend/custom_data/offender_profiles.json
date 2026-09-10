@@ -1,0 +1,175 @@
+{
+  "OFF-2026-2619": {
+    "id": "OFF-2026-2619",
+    "name": "RAHUL",
+    "cases": 2,
+    "convictions": 1,
+    "lastCrime": "1 days ago",
+    "status": "Minor",
+    "color": "#ef4444",
+    "risk": {
+      "score": 45,
+      "level": "MODERATE",
+      "gangs": [
+        "LCU"
+      ]
+    },
+    "behavior": [
+      {
+        "label": "Preferred Crime",
+        "value": "THEFT (50%)"
+      },
+      {
+        "label": "Target",
+        "value": "YOUGSTERS (50%)"
+      },
+      {
+        "label": "Preferred Area",
+        "value": "MG ROAD , BANGALORE (50%)"
+      },
+      {
+        "label": "Entry Method",
+        "value": "BIKE (50%)"
+      },
+      {
+        "label": "Escape Method",
+        "value": "BIKE (50%)"
+      },
+      {
+        "label": "Active Time",
+        "value": "10:00 (50%)"
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2026",
+        "events": [
+          "THEFT on 2026-07-22",
+          "CYBER CRIME on 2026-07-22"
+        ]
+      }
+    ],
+    "distribution": [
+      {
+        "type": "THEFT",
+        "count": 1
+      },
+      {
+        "type": "CYBER CRIME",
+        "count": 1
+      }
+    ]
+  },
+  "OFF-2026-7458": {
+    "id": "OFF-2026-7458",
+    "name": "NITHIN",
+    "cases": 1,
+    "convictions": 0,
+    "lastCrime": "Today",
+    "status": "Minor",
+    "color": "#f59e0b",
+    "risk": {
+      "score": 20,
+      "level": "LOW",
+      "gangs": [
+        "Alpha"
+      ]
+    },
+    "behavior": [
+      {
+        "label": "Preferred Crime",
+        "value": "Violent Crime (100%)"
+      },
+      {
+        "label": "Target",
+        "value": "childrens (100%)"
+      },
+      {
+        "label": "Preferred Area",
+        "value": "Mysore, Karnataka (100%)"
+      },
+      {
+        "label": "Entry Method",
+        "value": "bike (100%)"
+      },
+      {
+        "label": "Escape Method",
+        "value": "lorry (100%)"
+      },
+      {
+        "label": "Active Time",
+        "value": "2:00 PM (100%)"
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2026",
+        "events": [
+          "Violent Crime on 2026-07-23"
+        ]
+      }
+    ],
+    "distribution": [
+      {
+        "type": "Violent Crime",
+        "count": 1
+      }
+    ]
+  },
+  "OFF-2026-7768": {
+    "id": "OFF-2026-7768",
+    "name": "santhosh",
+    "cases": 1,
+    "convictions": 1,
+    "lastCrime": "Today",
+    "status": "Minor",
+    "color": "#10b981",
+    "risk": {
+      "score": 35,
+      "level": "MODERATE",
+      "gangs": [
+        "beta"
+      ]
+    },
+    "behavior": [
+      {
+        "label": "Preferred Crime",
+        "value": "bdfbr (100%)"
+      },
+      {
+        "label": "Target",
+        "value": "middle age (100%)"
+      },
+      {
+        "label": "Preferred Area",
+        "value": "Mysore, Karnataka (100%)"
+      },
+      {
+        "label": "Entry Method",
+        "value": "bike (100%)"
+      },
+      {
+        "label": "Escape Method",
+        "value": "lorry (100%)"
+      },
+      {
+        "label": "Active Time",
+        "value": "5.00 PM (100%)"
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2026",
+        "events": [
+          "bdfbr on 2026-07-23"
+        ]
+      }
+    ],
+    "distribution": [
+      {
+        "type": "bdfbr",
+        "count": 1
+      }
+    ]
+  }
+}

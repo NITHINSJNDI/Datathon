@@ -1,0 +1,41 @@
+version: '3.8'
+
+networks:
+  crime_intel_network:
+    driver: bridge
+
+services:
+  web-ui:
+    image: node:18-alpine
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+    command: >
+      sh -c "npm install && npm start"
+    ports:
+      - "3000:3000"
+    networks:
+      - crime_intel_network
+    depends_on:
+      api-backend:
+        condition: service_healthy
+
+  api-backend:
+    image: python:3.10-slim
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+    command: >
+      sh -c "pip install fastapi uvicorn pydantic pandas && uvicorn main:app --host 0.0.0.0 --port 8000"
+    ports:
+      - "8000:8000"
+    networks:
+      - crime_intel_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+

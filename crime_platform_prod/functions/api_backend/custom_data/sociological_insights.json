@@ -1,0 +1,38 @@
+{
+  "ageData": [
+    { "name": "<18", "cases": 180 },
+    { "name": "18-25", "cases": 850 },
+    { "name": "26-40", "cases": 540 },
+    { "name": "41-60", "cases": 210 },
+    { "name": "60+", "cases": 80 }
+  ],
+  "genderData": [
+    { "name": "Male", "value": 78 },
+    { "name": "Female", "value": 18 },
+    { "name": "Others", "value": 4 }
+  ],
+  "socioEconomicData": [
+    { "name": "Low Income", "crimes": 620 },
+    { "name": "Middle Income", "crimes": 340 },
+    { "name": "High Income", "crimes": 95 }
+  ],
+  "correlationData": [
+    { "x": 6.3, "y": 142 }, 
+    { "x": 8.1, "y": 160 }, 
+    { "x": 12.4, "y": 210 }, 
+    { "x": 4.5, "y": 95 }, 
+    { "x": 14.1, "y": 250 }, 
+    { "x": 9.2, "y": 185 },
+    { "x": 5.2, "y": 110 },
+    { "x": 11.5, "y": 195 },
+    { "x": 7.8, "y": 150 },
+    { "x": 10.3, "y": 175 }
+  ],
+  "riskFactors": [
+    { "name": "Drug Abuse", "percent": 90, "level": "High", "color": "#ef4444" },
+    { "name": "Poverty", "percent": 80, "level": "High", "color": "#ef4444" },
+    { "name": "Alcohol Abuse", "percent": 72, "level": "High", "color": "#ef4444" },
+    { "name": "School Dropout", "percent": 55, "level": "Medium", "color": "#f59e0b" },
+    { "name": "Domestic Violence", "percent": 45, "level": "Medium", "color": "#f59e0b" }
+  ]
+}

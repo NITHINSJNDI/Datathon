@@ -1,0 +1,135 @@
+{
+  "globalStats": {
+    "casesUnderInvestigation": 152,
+    "pendingEvidenceReviews": 14,
+    "overdueInvestigations": 5,
+    "auditIssues": 2
+  },
+  "caseData": {
+    "FIR-2026-00154": {
+      "caseId": "FIR-2026-00154",
+      "auditLog": [],
+      "timeline": [],
+      "evidenceIntegrity": [
+        "CCTV footage from nearby ATM showing the bike passing by at 10:32 PM.",
+        "Victim's statement.",
+        {
+          "evidence": "",
+          "uploaded_by": "",
+          "uploadDate": "",
+          "status": "Pending"
+        }
+      ],
+      "complianceChecklist": []
+    },
+    "FIR-2026-001023": {
+      "caseId": "FIR-2026-001023",
+      "auditLog": [
+        {
+          "time": "09:00 AM",
+          "date": "15-Jun-2026",
+          "officer": "Inspector Raj",
+          "action": "Created FIR"
+        },
+        {
+          "time": "09:45 AM",
+          "date": "15-Jun-2026",
+          "officer": "SI Kumar",
+          "action": "Added witness statement"
+        }
+      ],
+      "timeline": [],
+      "evidenceIntegrity": [
+        {
+          "evidence": "Victim Statement",
+          "uploadedBy": "SI Kumar",
+          "uploadDate": "15 Jun",
+          "status": "Verified"
+        },
+        {
+          "evidence": "Recovered Knife",
+          "uploadedBy": "Inspector Raj",
+          "uploadDate": "16 Jun",
+          "status": "Pending Review"
+        }
+      ],
+      "complianceChecklist": []
+    },
+    "FIR-2026-3708": {
+      "caseId": "FIR-2026-3708",
+      "timeline": [
+        {
+          "event": "cedvde",
+          "status": "completed"
+        }
+      ],
+      "complianceChecklist": [
+        {
+          "task": "vevedve",
+          "completed": true
+        },
+        {
+          "task": "",
+          "completed": false
+        }
+      ],
+      "evidenceIntegrity": [],
+      "auditLog": [
+        {
+          "time": "22:19:18",
+          "user": "vergr",
+          "role": "Investigator",
+          "action": "rgr",
+          "masked": true
+        }
+      ]
+    },
+    "FIR-2026-7651": {
+      "caseId": "FIR-2026-7651",
+      "timeline": [],
+      "complianceChecklist": [],
+      "evidenceIntegrity": [],
+      "auditLog": []
+    },
+    "FIR-2026-1765": {
+      "caseId": "FIR-2026-1765",
+      "timeline": [],
+      "complianceChecklist": [],
+      "evidenceIntegrity": [],
+      "auditLog": []
+    },
+    "FIR-2026-1039": {
+      "caseId": "FIR-2026-1039",
+      "timeline": [
+        {
+          "event": "dvvd",
+          "status": "completed"
+        }
+      ],
+      "complianceChecklist": [
+        {
+          "task": "dvdsvds",
+          "completed": true
+        }
+      ],
+      "evidenceIntegrity": [
+        {
+          "evidence": "evev",
+          "uploaded_by": "eve",
+          "uploadDate": "0056-02-24",
+          "status": "Verified"
+        }
+      ],
+      "auditLog": [
+        {
+          "date": "2026-07-23",
+          "time": "16:27:24",
+          "user": "dsvds",
+          "role": "Investigator",
+          "action": "dsdvds",
+          "masked": true
+        }
+      ]
+    }
+  }
+}

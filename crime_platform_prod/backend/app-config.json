@@ -1,0 +1,8 @@
+{
+  "env_variables": {
+    "APP_ENV": "production"
+  },
+  "command": "node server.js",
+  "stack": "node18",
+  "build_path": "."
+}

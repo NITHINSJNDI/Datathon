@@ -1,0 +1,8 @@
+{
+  "env_variables": {
+    "APP_ENV": "production"
+  },
+  "command": "python main.py",
+  "stack": "python_3_9",
+  "build_path": "."
+}

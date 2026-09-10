@@ -1,0 +1,36 @@
+{
+  "monthlyData": [
+    { "name": "Jan", "crimes": 400 },
+    { "name": "Feb", "crimes": 300 },
+    { "name": "Mar", "crimes": 450 },
+    { "name": "Apr", "crimes": 500 },
+    { "name": "May", "crimes": 480 },
+    { "name": "Jun", "crimes": 600 },
+    { "name": "Jul", "crimes": 550 },
+    { "name": "Aug", "crimes": 700 },
+    { "name": "Sep", "crimes": 850 },
+    { "name": "Oct", "crimes": 1100 },
+    { "name": "Nov", "crimes": 900 },
+    { "name": "Dec", "crimes": 1200 }
+  ],
+  "seasonalData": [
+    { "name": "Summer", "count": 850 },
+    { "name": "Monsoon", "count": 640 },
+    { "name": "Winter", "count": 720 },
+    { "name": "Festival Season", "count": 1120 }
+  ],
+  "eventData": [
+    { "name": "Diwali", "before": 120, "during": 260, "after": 140 },
+    { "name": "New Year", "before": 90, "during": 310, "after": 100 },
+    { "name": "IPL Match", "before": 70, "during": 180, "after": 75 },
+    { "name": "Election", "before": 110, "during": 240, "after": 130 }
+  ],
+  "calendarData": [
+    { "month": "Jan", "weeks": ["#10b981", "#10b981", "#facc15", "#facc15"] },
+    { "month": "Feb", "weeks": ["#10b981", "#facc15", "#ef4444", "#ef4444"] },
+    { "month": "Mar", "weeks": ["#10b981", "#10b981", "#facc15", "#facc15"] },
+    { "month": "Apr", "weeks": ["#facc15", "#ef4444", "#ef4444", "#f97316"] },
+    { "month": "May", "weeks": ["#facc15", "#facc15", "#f97316", "#facc15"] },
+    { "month": "Jun", "weeks": ["#10b981", "#facc15", "#facc15", "#10b981"] }
+  ]
+}

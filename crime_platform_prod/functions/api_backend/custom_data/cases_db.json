@@ -1,0 +1,192 @@
+[
+  {
+    "case_id": "FIR-2026-3708",
+    "crime_type": "THEFT",
+    "location": "MG ROAD , BANGALORE",
+    "date": "2026-07-22",
+    "incident_time": "10:00",
+    "time_range": "All Time",
+    "fir_text": "R4UFNJ4FNRJGNRJGNRJ",
+    "witness_statements": [],
+    "evidence": [],
+    "officer_notes": "Newly entered case.",
+    "timeline": [
+      {
+        "event": "cedvde",
+        "status": "completed"
+      }
+    ],
+    "modus_operandi": "VEHICLE THEFT",
+    "gang_name": "LCU",
+    "offender_name": "RAHUL",
+    "offender_id": "OFF-2026-2619",
+    "target": "YOUGSTERS",
+    "weapon": "KNIFE",
+    "entry": "BIKE",
+    "exit": "BIKE",
+    "demographics": {
+      "age": "21",
+      "gender": "Male",
+      "income": "Low",
+      "education_level": "HS or Less",
+      "employment_status": "Part-time",
+      "occupation": "Manual Labor",
+      "social_risk_factor": "Poverty",
+      "behavioral_risk": "Poverty"
+    },
+    "compliance_checklist": [
+      {
+        "task": "vevedve",
+        "completed": true
+      },
+      {
+        "task": "",
+        "completed": false
+      }
+    ],
+    "audit_logs": [
+      {
+        "time": "22:19:18",
+        "user": "vergr",
+        "role": "Investigator",
+        "action": "rgr",
+        "masked": true
+      }
+    ],
+    "financial_transactions": [],
+    "convicted": true
+  },
+  {
+    "case_id": "FIR-2026-7651",
+    "crime_type": "CYBER CRIME",
+    "location": "Intersection of 5th Ave and Broad St",
+    "date": "2026-07-22",
+    "incident_time": "5.00 PM",
+    "time_range": "All Time",
+    "fir_text": "rvrvr",
+    "witness_statements": [],
+    "evidence": [],
+    "officer_notes": "Newly entered case.",
+    "timeline": [],
+    "modus_operandi": "Phishing email",
+    "gang_name": "LCU",
+    "offender_name": "RAHUL",
+    "offender_id": "OFF-2026-2619",
+    "target": "elders",
+    "weapon": "mobile",
+    "entry": "mobile",
+    "exit": "mobile",
+    "demographics": {
+      "age": "21",
+      "gender": "Male",
+      "income": "Low",
+      "education_level": "HS or Less",
+      "employment_status": "Part-time",
+      "occupation": "Manual Labor",
+      "social_risk_factor": "Poverty",
+      "behavioral_risk": "Poverty"
+    }
+  },
+  {
+    "case_id": "FIR-2026-1765",
+    "crime_type": "Violent Crime",
+    "location": "Mysore, Karnataka",
+    "date": "2026-07-23",
+    "incident_time": "2:00 PM",
+    "time_range": "All Time",
+    "fir_text": "vhvhr",
+    "witness_statements": [],
+    "evidence": [],
+    "officer_notes": "Newly entered case.",
+    "timeline": [],
+    "modus_operandi": "Break-in",
+    "gang_name": "Alpha",
+    "offender_name": "NITHIN",
+    "offender_id": "OFF-2026-7458",
+    "target": "childrens",
+    "weapon": "blade",
+    "entry": "bike",
+    "exit": "lorry",
+    "demographics": {
+      "age": "34",
+      "gender": "Female",
+      "income": "Medium",
+      "education_level": "Some College",
+      "employment_status": "Full-time",
+      "occupation": "Service",
+      "social_risk_factor": "Migrated",
+      "behavioral_risk": ""
+    }
+  },
+  {
+    "case_id": "FIR-2026-1039",
+    "crime_type": "bdfbr",
+    "location": "Mysore, Karnataka",
+    "date": "2026-07-23",
+    "incident_time": "5.00 PM",
+    "time_range": "All Time",
+    "fir_text": "gg54g5g",
+    "witness_statements": [],
+    "evidence": [
+      {
+        "evidence": "evev",
+        "uploaded_by": "eve",
+        "uploadDate": "0056-02-24",
+        "status": "Verified"
+      }
+    ],
+    "officer_notes": "Newly entered case.",
+    "timeline": [
+      {
+        "event": "dvvd",
+        "status": "completed"
+      }
+    ],
+    "modus_operandi": "shth",
+    "gang_name": "beta",
+    "offender_name": "santhosh",
+    "offender_id": "OFF-2026-7768",
+    "target": "middle age",
+    "weapon": "KNIFE",
+    "entry": "bike",
+    "exit": "lorry",
+    "demographics": {
+      "age": "32",
+      "gender": "Others",
+      "income": "Medium",
+      "education_level": "Some College",
+      "employment_status": "Part-time",
+      "occupation": "Manual Labor",
+      "social_risk_factor": "Urbanization",
+      "behavioral_risk": "Domestic Violence"
+    },
+    "compliance_checklist": [
+      {
+        "task": "dvdsvds",
+        "completed": true
+      }
+    ],
+    "audit_logs": [
+      {
+        "date": "2026-07-23",
+        "time": "16:27:24",
+        "user": "dsvds",
+        "role": "Investigator",
+        "action": "dsdvds",
+        "masked": true
+      }
+    ],
+    "financial_transactions": [
+      {
+        "id": "scsa",
+        "from": "vvdv",
+        "to": "eve",
+        "amount": "veve",
+        "date": "evde",
+        "risk": "Low",
+        "linked_case": "ee"
+      }
+    ],
+    "convicted": true
+  }
+]

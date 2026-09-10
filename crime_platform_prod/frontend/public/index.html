@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Crime Analytics Platform</title>
+  </head>
+  <body>
+    <script>
+      window.addEventListener('error', function(e) {
+        var err = document.createElement('div');
+        err.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:white;color:red;z-index:99999;padding:20px;font-family:monospace;white-space:pre-wrap;';
+        err.innerHTML = '<h1>Global JS Error</h1><p>' + e.message + '</p><p>Line: ' + e.lineno + '</p><p>Source: ' + e.filename + '</p>';
+        document.body.appendChild(err);
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        var err = document.createElement('div');
+        err.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:white;color:red;z-index:99999;padding:20px;font-family:monospace;white-space:pre-wrap;';
+        err.innerHTML = '<h1>Unhandled Promise Rejection</h1><p>' + (e.reason && e.reason.message ? e.reason.message : String(e.reason)) + '</p>';
+        document.body.appendChild(err);
+      });
+    </script>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

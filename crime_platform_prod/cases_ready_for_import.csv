@@ -1,0 +1,5 @@
+case_id,crime_type,location,c_date,time_range,description,modus_operandi,gang_name
+FIR-2026-3708,THEFT,"MG ROAD , BANGALORE",2026-07-22,All Time,,VEHICLE THEFT,LCU
+FIR-2026-7651,CYBER CRIME,Intersection of 5th Ave and Broad St,2026-07-22,All Time,,Phishing email,LCU
+FIR-2026-1765,Violent Crime,"Mysore, Karnataka",2026-07-23,All Time,,Break-in,Alpha
+FIR-2026-1039,bdfbr,"Mysore, Karnataka",2026-07-23,All Time,,shth,beta

@@ -1,0 +1,13 @@
+{
+	"deployment": {
+		"name": "api_backend",
+		"stack": "python_3_9",
+		"type": "advancedio",
+		"env_variables": {
+            "APP_ENV": "production"
+        }
+	},
+	"execution": {
+		"main": "main.py"
+	}
+}

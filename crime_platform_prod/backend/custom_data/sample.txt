@@ -1,0 +1,3 @@
+This is a sample custom data file. You can drop any website text, PDFs, or CSV files into this directory.
+The RAG chatbot will automatically ingest them and use them to answer questions!
+For example, the website rules dictate that all information provided must be factual.

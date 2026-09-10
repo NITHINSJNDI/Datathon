@@ -1,0 +1,35 @@
+{
+  "activeCase": "FIR-2025/11/402",
+  "timeline": [
+    {
+      "date": "Nov 12, 10:00 AM",
+      "event": "Incident reported at Central Hub.",
+      "status": "COMPLETED",
+      "color": "#0284c7"
+    },
+    {
+      "date": "Nov 12, 02:30 PM",
+      "event": "CCTV footage secured from adjacent stores.",
+      "status": "COMPLETED",
+      "color": "#0284c7"
+    },
+    {
+      "date": "Nov 13, 09:00 AM",
+      "event": "Forensic lab results expected for fingerprints.",
+      "status": "PENDING",
+      "color": "#f59e0b"
+    }
+  ],
+  "aiLeads": [
+    {
+      "type": "Pattern Match Detected",
+      "icon": "🔍",
+      "description": "Modus Operandi matches 3 unsolved burglaries from October 2025 in the neighboring district."
+    },
+    {
+      "type": "Recommendation",
+      "icon": "💡",
+      "description": "Cross-reference suspect vehicle plates with October Toll Plaza logs (Zone B)."
+    }
+  ]
+}

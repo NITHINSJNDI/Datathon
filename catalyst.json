@@ -1,0 +1,11 @@
+{
+  "client": {
+    "source": "crime_platform_prod/frontend/build"
+  },
+  "appsail": [
+    {
+      "source": ".",
+      "name": "backend"
+    }
+  ]
+}

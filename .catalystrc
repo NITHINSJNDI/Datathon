@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "45321000000015010",
+      "name": "K-CAIP",
+      "domain": {
+        "id": "50044189054",
+        "name": "k-caip-60079231783.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60079231783",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "crimes": [
+    {
+      "id": "FIR-2026-3708",
+      "offender_id": "OFF-2026-2619",
+      "name": "New Case FIR-2026-3708",
+      "lat": 12.9733,
+      "lng": 77.6083,
+      "type": "Theft / Burglary",
+      "mo": "Vehicle Theft",
+      "date": "Today",
+      "timeRange": "All Time",
+      "location": "MG ROAD, BANGALORE"
+    },
+    {
+      "id": "FIR-2026-7651",
+      "offender_id": "OFF-2026-2619",
+      "name": "New Case FIR-2026-7651",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "type": "CYBER CRIME",
+      "mo": "Phishing email",
+      "date": "2026-07-22",
+      "timeRange": "All Time",
+      "location": "Intersection of 5th Ave and Broad St"
+    },
+    {
+      "id": "FIR-2026-1765",
+      "offender_id": "OFF-2026-7458",
+      "name": "New Case FIR-2026-1765",
+      "lat": 12.3051828,
+      "lng": 76.6553609,
+      "type": "Violent Crime",
+      "mo": "Break-in",
+      "date": "2026-07-23",
+      "timeRange": "All Time",
+      "location": "Mysore, Karnataka"
+    },
+    {
+      "id": "FIR-2026-1039",
+      "offender_id": "OFF-2026-7768",
+      "name": "New Case FIR-2026-1039",
+      "lat": 12.3051828,
+      "lng": 76.6553609,
+      "type": "bdfbr",
+      "mo": "shth",
+      "date": "2026-07-23",
+      "timeRange": "All Time",
+      "location": "Mysore, Karnataka"
+    }
+  ],
+  "hotspots": [],
+  "emergingClusters": []
+}
